@@ -1,7 +1,7 @@
 // Not Giriş — çevrimdışı önbellek. Mehmet Karadeniz, 2026-2027
 // Uygulama dosyaları: önce ağ (güncelleme hemen gelsin), ağ yoksa önbellek.
 // Büyük dosyalar (OCR motoru, dil verisi, model): önce önbellek.
-const CACHE = 'notgiris-v0.6.1';
+const CACHE = 'notgiris-v0.6.2';
 const BUYUK = ['vendor/', 'lang/', 'model/', 'icons/'];
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/app.css',
@@ -16,7 +16,7 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith('notgiris-v') && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
