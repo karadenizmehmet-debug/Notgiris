@@ -2,7 +2,7 @@
 // Mehmet Karadeniz, 2026-2027
 // Tüm veriler bu cihazın localStorage alanında tutulur; hiçbir yere gönderilmez.
 
-const SURUM = '0.7';
+const SURUM = '0.7.1';
 const YARDIMCI_GEREKEN = '0.5.0'; // e-Okul yardımcısının (eokul.user.js) en az bu sürümü
 const ANAHTAR = 'notgiris_v2';
 const $ = s => document.querySelector(s);
@@ -54,7 +54,7 @@ function benzerlik(a, b) {
   return (2 * ortak) / (a.length - 1 + b.length - 1);
 }
 const topla = p => p.reduce((t, v) => t + (Number(v) || 0), 0);
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 // ---------- Sekmeler ----------
 document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => sekme(b.dataset.tab)));
