@@ -2,7 +2,7 @@
 // Mehmet Karadeniz, 2026-2027
 // Tüm veriler bu cihazın localStorage alanında tutulur; hiçbir yere gönderilmez.
 
-const SURUM = '0.7.1';
+const SURUM = '0.8.0';
 const YARDIMCI_GEREKEN = '0.5.0'; // e-Okul yardımcısının (eokul.user.js) en az bu sürümü
 const ANAHTAR = 'notgiris_v2';
 const $ = s => document.querySelector(s);
@@ -281,6 +281,7 @@ function tabloCiz() {
     ? `${s.satirlar.length} öğrenci${supToplam ? ` · ${supToplam} hücre kontrol bekliyor` : ' · hepsi kontrol edildi'}`
     : 'Henüz puan yok. Listenin fotoğrafını çekin, Excel dosyasını seçin ya da Excel\'den yapıştırın.';
   $('#altButonlar').hidden = !s.satirlar.length;
+  document.body.classList.toggle('bos', !s.satirlar.length);
 }
 
 function aktarimVerisi() {

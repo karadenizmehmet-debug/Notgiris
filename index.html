@@ -30,8 +30,9 @@
 <main>
   <!-- PUANLAR -->
   <section id="tab-puan" class="tab aktif">
+    <div class="cizelge" aria-hidden="true"><b>Ad Soyad</b><b>1</b><b>2</b><b>3</b><b>Top.</b><i></i><u>8</u><u>10</u><u>5</u><u class="t">23</u><i></i><u>10</u><u class="k">7</u><u>9</u><u class="t">26</u><i></i><u>6</u><u>8</u><u>10</u><u class="t">24</u></div>
     <div class="giris">
-      <label class="buyuk-buton"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7H7l1.5-2.5h7L17 7h2.5A1.5 1.5 0 0 1 21 8.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/><circle cx="12" cy="13" r="4"/></svg><span>Listenin fotoğrafı</span>
+      <label class="buyuk-buton cek"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7H7l1.5-2.5h7L17 7h2.5A1.5 1.5 0 0 1 21 8.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/><circle cx="12" cy="13" r="4"/></svg><span>Listenin fotoğrafı</span>
         <input type="file" id="foto" accept="image/*" capture="environment" hidden>
       </label>
       <label class="buyuk-buton ikinci"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span>Excel / CSV dosyası</span>
@@ -55,12 +56,12 @@
     <div class="ozet" id="ozet"></div>
     <div class="tablo-kap"><table id="tablo"><thead></thead><tbody></tbody></table></div>
 
-    <div class="butonlar" id="altButonlar">
+    <div class="butonlar" id="altButonlar" hidden>
       <button id="kopyala" class="birincil">e-Okul için kopyala</button>
       <button id="csv" class="ikincil">CSV indir</button>
       <button id="temizle" class="tehlike">Temizle</button>
     </div>
-    <small class="ipucu">Sarı hücreleri fotoğraftaki küçük resimle karşılaştırıp düzeltin. Sonra <b>e-Okul'a gönder</b>'e basın ve Firefox'ta e-Okul not giriş sekmesine geçin: kutular kendiliğinden dolar. Kontrol edip e-Okul'un <b>Kaydet</b> düğmesine siz basın.</small>
+    <small class="ipucu yolda">Sarı hücreleri fotoğraftaki küçük resimle karşılaştırıp düzeltin. Sonra <b>e-Okul'a gönder</b>'e basın ve Firefox'ta e-Okul not giriş sekmesine geçin: kutular kendiliğinden dolar. Kontrol edip e-Okul'un <b>Kaydet</b> düğmesine siz basın.</small>
     <div id="yardimciDurum" class="yardimci"></div>
   </section>
 
